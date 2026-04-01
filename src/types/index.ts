@@ -17,8 +17,4 @@ export type AppState = {
   searchQuery: string;
   categoryFilter: string;
   typeFilter: 'all' | TransactionType;
-  dateRange: {
-    from: string;
-    to: string;
-  };
 };

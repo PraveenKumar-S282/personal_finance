@@ -34,7 +34,6 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
   const [searchQuery, setSearchQuery] = useState('');
   const [categoryFilter, setCategoryFilter] = useState('all');
   const [typeFilter, setTypeFilter] = useState<'all' | TransactionType>('all');
-  const [dateRange, setDateRange] = useState({ from: '', to: '' });
 
   useEffect(() => {
     localStorage.setItem('finance_role', role);
@@ -90,7 +89,6 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       searchQuery,
       categoryFilter,
       typeFilter,
-      dateRange,
       activeTab,
       setRole,
       setSearchQuery,
